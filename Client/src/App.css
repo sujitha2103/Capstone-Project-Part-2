@@ -1,0 +1,198 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef3ff;
+  color: #333;
+}
+
+/* Main Heading */
+h1 {
+  text-align: center;
+  color: #3157a4;
+  margin-top: 30px;
+}
+
+h2 {
+  text-align: center;
+  color: #4267b2;
+}
+
+h3 {
+  color: #3157a4;
+  margin-top: 25px;
+}
+
+/* Forms */
+form {
+  width: 380px;
+  max-width: 90%;
+  margin: 25px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #cbd5e8;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  margin-top: 7px;
+  border: 1px solid #ccd5e5;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4267b2;
+}
+
+/* Buttons */
+button {
+  background-color: #4267b2;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  margin: 10px 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #294b91;
+}
+
+
+/* Professional Dashboard */
+
+.dashboard {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.dashboard h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.dashboard h2 {
+  margin-bottom: 30px;
+}
+
+/* Section Headings */
+.dashboard h3 {
+  background: transparent;
+  box-shadow: none;
+  margin: 30px auto 20px;
+  padding: 10px;
+  color: #3157a4;
+}
+
+/* Progress Details */
+.dashboard > p {
+  display: inline-block;
+  background: white;
+  padding: 18px 25px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #cbd5e8;
+  min-width: 180px;
+}
+
+/* Individual Study Session Cards */
+.dashboard > div:has(h4) {
+  background: white;
+  border: 1px solid #dce4f5;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 15px;
+  max-width: 650px;
+  box-shadow: 0 5px 18px rgba(49, 87, 164, 0.12);
+}
+
+.dashboard > div:has(h4) h4 {
+  color: #3157a4;
+  font-size: 21px;
+}
+
+/* Buttons */
+.dashboard button {
+  padding: 11px 20px;
+  border-radius: 7px;
+  margin: 8px;
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    width: 95%;
+    padding: 10px;
+  }
+
+  .dashboard > p {
+    display: block;
+  }
+}
+
+
+/* Session Cards */
+.session-card {
+  background-color: white;
+  border: 1px solid #dce4f5;
+  padding: 22px;
+  margin: 20px auto;
+  border-radius: 12px;
+  max-width: 650px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.session-card h4 {
+  color: #3157a4;
+  font-size: 20px;
+  margin-top: 5px;
+}
+
+.session-card p {
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+  .dashboard {
+    width: 95%;
+    padding: 15px;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  button {
+    padding: 9px 12px;
+  }
+
+  .session-card {
+    width: 100%;
+  }
+}
